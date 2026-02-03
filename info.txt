@@ -1,0 +1,6 @@
+
+- Generate blog plan
+- run each section seperate
+- save summary for each section
+- develope architecture diagram (draw.io)
+- handle custom request in feedback
